@@ -9,7 +9,7 @@ No no, don't worry, it's very simple to use, as it requires (almost) zero human 
  
 ## What is it for?
 Gold GUARD is a server management tool for anyone! Though it shines most in dogfighting servers due to its glitch detection and mech detection.
-But I recommend it everywhere, Trailmakers still has ~~(A LOT)~~ its fair share of stability issues, and Gold GUARD aims to help you deal with them.
+But I recommend it everywhere, Trailmakers still has ~~A LOT~~ its fair share of stability issues, and Gold GUARD aims to help you deal with them.
 ## What can it do?
 A lot. Like, a lot a lot. To put it simply, it's made to combat server crashing, keep FPS high, and punish speed-glitching. I'll list everything the strongest version does below, for 16K and 8K versions check [the feature comparison](FeatureComp.md)
 
