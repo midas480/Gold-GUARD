@@ -9,7 +9,7 @@ No no, don't worry, it's very simple to use, as it requires (almost) zero human 
 Gold GUARD is a server management tool for anyone! Though it shines most in dogfighting servers due to its glitch detection and mech detection.
 But I recommend it everywhere, Trailmakers still has ~~(A LOT)~~ its fair share of stability issues, and Gold GUARD aims to help you deal with them.
 ## What can it do?
-A lot. Like, a lot a lot. To put it simply, it's made to combat server crashing, keep FPS high, and punish speed-glitching. I'll list everything the strongest version does below, for 16K and 8K versions check [the feature comparison](Featurecomp.md)
+A lot. Like, a lot a lot. To put it simply, it's made to combat server crashing, keep FPS high, and punish speed-glitching. I'll list everything the strongest version does below, for 16K and 8K versions check [the feature comparison](FeatureComp.md)
 
 **Anti-speedglitch:** Detects and punishes suspicious acceleration and speeds.
 
@@ -50,7 +50,7 @@ can also be accessed through chat commands.
 Commands listed below are for the 24 Karats version.
 
 Some commands and features may not be available in lighter versions.
-Check [Featurecomp.md](Featurecomp.md) for details.
+Check [Featurecomp.md](FeatureComp.md) for details.
 
 #### Admin / Whitelisted only:
 
@@ -83,7 +83,7 @@ For example ```.kickall ex midas480``` would kick every non-whitelisted person i
 
 ```.comp <number>``` - sets the build complexity limit
 
-```.maxlag <MAX|MID|LOW|ULOW> <number>``` - Configures lag and explosive block limits. Full list of affected blocks: [Lagblocks.md](Lagblocks.md)
+```.maxlag <MAX|MID|LOW|ULOW> <number>``` - Configures lag and explosive block limits. Full list of affected blocks: [Lagblocks.md](LagBlocks.md)
 
 ```.maxlag enable``` - Enables the system.
 
@@ -146,7 +146,7 @@ of the three main Gold GUARD editions!
 
 Performance ratings are relative comparisons between versions.
 
-For a [full feature comparison](Featurecomp.md), check out the detailed documentation!
+For a [full feature comparison](FeatureComp.md), check out the detailed documentation!
 
 Note that no 'server mod' or 'admin mod' is fully bulletproof. It can always be bypassed by the biggest losers who simply refuse to follow rules. Yes even BartholomewJamesthefourth2014's 'Xtreme undetectable unbypassable AC anticheat', can and will be bypassed.
 
