@@ -83,7 +83,7 @@ For example ```.kickall ex midas480``` would kick every non-whitelisted person i
 
 ```.comp <number>``` - sets the build complexity limit
 
-```.maxlag <MAX|MID|LOW|ULOW> <number>``` - Configures lag and explosive block limits. Full list of affected blocks: [Lagblocks.md](LagBlocks.md)
+```.maxlag <MAX|MID|LOW|ULOW> <number>``` - Configures lag and explosive block limits. Full list of affected blocks: [LagBlocks.md](LagBlocks.md)
 
 ```.maxlag enable``` - Enables the system.
 
