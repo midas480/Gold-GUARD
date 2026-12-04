@@ -153,9 +153,11 @@ For a [full feature comparison](FeatureComp.md), check out the detailed document
 Note that no 'server mod' or 'admin mod' is fully bulletproof. It can always be bypassed by the biggest losers who simply refuse to follow rules. Yes even BartholomewJamesthefourth2014's 'Xtreme undetectable unbypassable AC anticheat', can and will be bypassed.
 
 ## Note to people that want to contribute
-Most of this mod is finished, but there's just one thing pissing me off: The trading system. It's very unreliable, sometimes it teleports you into the ground, or way too high up, or it clips your vehicle into the ground. This is something I could really use your help with
-Mech/RC detection is currently undergoing a major overhaul, I don't recommend spending time on these
-Flashbulb is adding more guns and blocks mid-December, so these need to be added to the maxlag-stuff as well
+Most of this mod is finished, but there's just one thing pissing me off: The trading system. It's very unreliable, sometimes it teleports you into the ground, or way too high up, or it clips your vehicle into the ground. This is something I could really use your help with.
+
+Mech/RC detection is currently undergoing a major overhaul, I don't recommend spending time on these.
+
+Flashbulb is adding more guns and blocks mid-December, so these need to be added to the maxlag-stuff as well.
 
 -----
 ## Special thanks
