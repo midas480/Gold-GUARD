@@ -6,15 +6,15 @@
 
 - ❔ = Being tested or reworked (Might function in this version)
 
-- / = Currently broken (Implemented, but not functional. Intended to be fixed.)
+- ➖ = Currently broken (Implemented, but not functional. Intended to be fixed.)
 
-The GUI❔ column indicates whether the corresponding feature
+The GUI? column indicates whether the corresponding feature
 is accessible through the GUI.
 
 For the GUI? column:
 - ✅ = Available and functional in the GUI
 - ❌ = Not available in the GUI
-- / = Available in the GUI, but currently broken
+- ➖ = Available in the GUI, but currently broken
 - ❔ = Currently experimental; only available in ASSAY.
 ASSAY is an experimental build. Features marked as supported may still behave unexpectedly, and functionality is subject to change.
 
@@ -42,7 +42,7 @@ detected sooner.
 | Feature | 24 Karats | 16 Karats | 8 Karats | ASSAY | GUI? |
 |---|:---:|:---:|:---:|:---:|:---:|
 | Player kicking | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Kickall | ✅ | ✅ | ✅ | ✅ | / |
+| Kickall | ✅ | ✅ | ✅ | ✅ | ➖ |
 | Player banning / unbanning | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Player whitelisting / unwhitelisting | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Player freezing | Very fast repositioning | Very fast repositioning | Slow repositioning | Very fast repositioning | ✅ |
@@ -58,13 +58,13 @@ player is teleported back to their recorded position.
 
 | Feature | 24 Karats | 16 Karats | 8 Karats | ASSAY | GUI? |
 |---|:---:|:---:|:---:|:---:|:---:|
-| Admin logs | ✅ | ✅ | ✅ | ✅ | / |
+| Admin logs | ✅ | ✅ | ✅ | ✅ | ➖ |
 | Server status | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Server privacy | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Build complexity limit | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Automatic structure cleanup | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Manual structure cleanup | ✅ | ✅ | ✅ | ✅ | ❔ |
-| Settings presets | ✅ | ✅ | ✅ | ✅ | / |
+| Settings presets | ✅ | ✅ | ✅ | ✅ | ➖ |
 
 ⚠️ Putting the build complexity limit too high may cause lag, especially when using the 24K version or on servers with lots of other mods.
 
