@@ -27,6 +27,10 @@ A lot. Like, a lot a lot. To put it simply, it's made to combat server crashing,
 
 **Vehicle trading:** Allows players to trade vehicles. (currently VERY unstable)
 
+**Vigilance:** Allows for detecting suspicious behaviour on certain players quicker.
+
+**Safeguard:** Allows for removing players from detectors after being in the server for X minutes.
+
 ## GUI:
 
 **Home** - (shockingly) The Home screen
@@ -107,6 +111,12 @@ For example ```.kickall ex midas480``` would kick every non-whitelisted person i
 
 ```.cleandelay <minutes>``` - sets the timer interval for automatic structure clearing (0 to disable).
 
+```.safeguard``` - Toggles safeguard
+
+```.safeguard <number>``` - Sets the time required for a player to enter safeguard mode
+
+```.vigilance <playername>``` / ```playerID>``` - Toggles vigilance for this player
+
 #### For everyone
 
 ```.gui``` / ```.guard``` - opens the Home GUI
@@ -137,6 +147,8 @@ of the three main Gold GUARD editions!
 
 | Feature | 24 Karats | 16 Karats | 8 Karats |
 |---|:---:|:---:|:---:|
+| Vigilance | ✓ | ✗ | ✗ |
+| Safeguard | ✓ | ✓ | ✓ |
 | Glitch detection | ✓ | ✓ | ✗ |
 | Mech detection | ✓ | ✓ | ✗ |
 | RC detection | ✓ | ✓ | ✗ |
