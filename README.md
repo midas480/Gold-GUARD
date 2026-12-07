@@ -129,7 +129,8 @@ For example ```.kickall ex midas480``` would kick every non-whitelisted person i
 
 ```.trade no``` - declines a pending trade request
 
-More commands are coming soon!
+More commands are coming soon! Check [Upcoming](Upcoming.md) for a small list of features that may be added!
+
 -----
 ## Installation guide
 1. Search for "Gold GUARD" on the Steam Workshop and choose your version (24 Karats has the most features, 8 Karats is the most resource-efficient. And don't get the ASSAY version unless you're okay with bugs, as that's the experimental one)
@@ -167,9 +168,7 @@ Note that no 'server mod' or 'admin mod' is fully bulletproof. It can always be 
 ## Note to people that want to contribute
 Most of this mod is finished, but there's just one thing pissing me off: The trading system. It's very unreliable, sometimes it teleports you into the ground, or way too high up, or it clips your vehicle into the ground. This is something I could really use your help with.
 
-Mech/RC detection is currently undergoing a major overhaul, I don't recommend spending time on these.
-
-Flashbulb is adding more guns and blocks mid-December, so these need to be added to the maxlag-stuff as well.
+for a full list of things i want to get done go to [Upcoming.md](Upcoming.md)
 
 -----
 ## Special thanks
