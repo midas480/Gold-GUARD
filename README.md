@@ -130,7 +130,7 @@ For example ```/kickall ex midas480``` would kick every non-whitelisted person i
 
 ```/rules``` - opens the server rules panel
 
-More commands are coming soon! Check [Upcoming](Upcoming.md) for a small list of features that may be added!
+More commands are coming soon! Suggest new features on here, or on my Discord @midas480!
 
 -----
 ## Installation guide
