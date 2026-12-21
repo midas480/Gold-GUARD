@@ -8,6 +8,8 @@
 
 - ➖ = Currently broken (Implemented, but not functional. Intended to be fixed.)
 
+- ⚪ = Not implemented and being worked on. Intended to be implemented.
+
 The GUI? column indicates whether the corresponding feature
 is accessible through the GUI.
 
@@ -21,32 +23,48 @@ ASSAY is an experimental build. Features marked as supported may still behave un
 If a feature is not supported in a particular version,
 its associated command(s) are not supported either.
 
+## GUI simple mode hides (does NOT remove) the following settings:
+
+Dynamic cleaning**
+
+Admin logs
+
+Maxlag / lagdetection settings
+
+Boat detection settings
+
+
+** Currently reworking this being hidden
 ## Detection and server protection
 
 | Feature | 24 Karats | 16 Karats | 8 Karats | ASSAY | GUI? |
 |---|:---:|:---:|:---:|:---:|:---:|
 | Speed Jump Threshold (SJT) / Acceleration detection | ✅ | ✅ | ❌ | ✅ | ✅ |
 | Speed-cap enforcement | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Mech detection | ✅ | ✅ | ❌ | ❔ | ✅ |
-| RC detection | ✅ | ✅ | ❌ | ❔ | ✅ |
-| Lag protection scanning frequency | Fastest scanning | Fast scanning | Slower scanning | ❔ | ✅ |
+| Mech detection | ✅ | ✅ | ❌ | ✅ | ✅ |
+| Boat / Submarine detection** | ✅ | ✅ | ❌ | ✅ | ✅ |
+| RC detection | ✅ | ✅ | ❌ | ✅ | ✅ |
+| Lag protection scanning frequency* | Fastest scanning | Fast scanning | Slower scanning | Fastest scanning | ✅ |
 | Vigilance | ✅ | ❌ | ❌ | ✅ | ✅ |
 | Safeguard | ✅ | ✅ | ✅ | ✅ | ✅ |
 
-A higher scanning frequency means potentially problematic
+***A higher scanning frequency means potentially problematic
 blocks are checked more frequently and can therefore be
 detected sooner.
+
+**** Currently unavailable via commands, will be patched soon
 
 ## Player moderation
 
 | Feature | 24 Karats | 16 Karats | 8 Karats | ASSAY | GUI? |
 |---|:---:|:---:|:---:|:---:|:---:|
 | Player kicking | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Kickall | ✅ | ✅ | ✅ | ✅ | ➖ |
+| Kickall | ✅ | ✅ | ✅ | ✅ | ✅***** |
 | Player banning / unbanning | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Player whitelisting / unwhitelisting | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Player freezing | Very fast repositioning | Very fast repositioning | Slow repositioning | Very fast repositioning | ✅ |
+| Player freezing / unfreezing| Very fast repositioning | Very fast repositioning | Slow repositioning | Very fast repositioning | ✅ |
 | Player listing | ✅ | ✅ | ✅ | ✅ | ✅ |
+| AFK kicking | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 Player freezing works by recording the player's current
 position and repeatedly teleporting them back to it.
@@ -54,17 +72,19 @@ position and repeatedly teleporting them back to it.
 The faster the repositioning, the more frequently the
 player is teleported back to their recorded position.
 
+***** Arguments used in commands like ```in``` or `ex` are not supported; you can only kick all non admins
+
 ## General server management
 
 | Feature | 24 Karats | 16 Karats | 8 Karats | ASSAY | GUI? |
 |---|:---:|:---:|:---:|:---:|:---:|
-| Admin logs | ✅ | ✅ | ✅ | ✅ | ➖ |
+| Admin logs | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Server status | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Server privacy | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Build complexity limit | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Automatic structure cleanup | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Manual structure cleanup | ✅ | ✅ | ✅ | ✅ | ❔ |
-| Settings presets | ✅ | ✅ | ✅ | ✅ | ➖ |
+| Manual structure cleanup | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Settings presets | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ⚠️ Putting the build complexity limit too high may cause lag, especially when using the 24K version or on servers with lots of other mods.
 
@@ -75,7 +95,7 @@ Feel free to ignore this warning if you have a beefy PC.
 | Feature | 24 Karats | 16 Karats | 8 Karats | ASSAY | GUI? |
 |---|:---:|:---:|:---:|:---:|:---:|
 | Server rules | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Vehicle trading | ❔ | ❔ | ❔ | ❔ | ❌ |
+| Vehicle trading | ⚪ | ⚪ | ⚪ | ❔ | ⚪ |
 
 ## Which version should I choose❔
 
