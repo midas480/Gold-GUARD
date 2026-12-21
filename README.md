@@ -3,13 +3,13 @@
 <img width="512" height="512" alt="Preview" src="https://github.com/user-attachments/assets/4e473ef4-7439-47ff-b568-6814b4e0fae5" />
 
 Heyo! I've made a ~~very complicated~~ simple server management mod for the hit game Trailmakers!
-No no, don't worry, it's very simple to use, as it requires (almost) zero human attention to function. The mod does a lot of the boring stuff for you, so you can focus on actually playing the game.
+No no, don't worry, it's very simple to use, as it requires (almost) zero human attention to function. The mod does all of the boring stuff for you, so you can focus on actually playing the game.
 
 <img width="379" height="204" alt="image" src="https://github.com/user-attachments/assets/28e3e0e7-2bda-4447-b35c-52f14f79dbe1" />
  
 ## What is it for?
 Gold GUARD is a server management tool for anyone! Though it shines most in dogfighting servers due to its glitch detection and mech detection.
-But I recommend it everywhere, Trailmakers still has ~~A LOT~~ its fair share of stability issues, and Gold GUARD aims to help you deal with them.
+But I recommend it everywhere, Trailmakers still has its fair share of stability issues, and Gold GUARD aims to help you deal with them.
 ## What can it do?
 A lot. Like, a lot a lot. To put it simply, it's made to combat server crashing, keep FPS high, and punish speed-glitching. I'll list everything the strongest version does below, for 16K and 8K versions check [the feature comparison](FeatureComp.md)
 
@@ -33,6 +33,8 @@ A lot. Like, a lot a lot. To put it simply, it's made to combat server crashing,
 
 ## GUI:
 
+**Mode selection** - Switch between two modes; simple and advanced, to make configuration easy as pie
+
 **Home** - (shockingly) The Home screen
 
 **Rules** - Current rules of the server
@@ -45,7 +47,8 @@ A lot. Like, a lot a lot. To put it simply, it's made to combat server crashing,
 
 **Credits** - Small credits section for the special thanks, server version and where I link my socials
 
-<img width="254" height="405" alt="image" src="https://github.com/user-attachments/assets/10e16ed8-e782-4e2a-b9b8-073c36813a79" /> 
+<img width="247" height="398" alt="image" src="https://github.com/user-attachments/assets/198a2e4f-656e-4236-9ea0-ea97111ab202" />
+
 
 -----
 
@@ -56,78 +59,76 @@ can also be accessed through chat commands.
 Commands listed below are for the 24 Karats version.
 
 Some commands and features may not be available in lighter versions.
-Check [Featurecomp.md](FeatureComp.md) for details.
+Check [Featurecomp/md](FeatureComp.md) for details.
 
 #### Admin / Whitelisted only:
 
-```.list``` / ```.players``` - lists all players active on the server, their team (left), and their player ID (right)
+```/list``` / ```/players``` - lists all players active on the server, their team (left), and their player ID (right)
 
-```.kick <player name / ID>``` kicks a player from the server
+```/kick <player name / ID>``` kicks a player from the server
 
-```.kickall``` - kicks all non-whitelisted players from the server. Supports ```.kickall ex <targets>``` and ```.kickall in <targets>```. where all targets after ```in``` are included even if whitelisted, and ```ex``` are excluded even if not whitelisted.
-For example ```.kickall ex midas480``` would kick every non-whitelisted person in the server except Midas, and ```.kickall in Jesse``` would kick every non-whitelisted person in the server AND Jesse, even if she is whitelisted. these can also be combined like ```.kickall ex midas480 in Jesse```
+```/kickall``` - kicks all non-whitelisted players from the server. Supports ```/kickall ex <targets>``` and ```/kickall in <targets>```. where all targets after ```in``` are included even if whitelisted, and ```ex``` are excluded even if not whitelisted.
+For example ```/kickall ex midas480``` would kick every non-whitelisted person in the server except Midas, and ```/kickall in Jesse``` would kick every non-whitelisted person in the server AND Jesse, even if she is whitelisted. These can also be combined like ```/kickall ex midas480 in Jesse```
 
-```.server``` - toggles server privacy between public and private mode. In private mode no new people can join, but existing players stay in the server
+```/privacy``` - toggles server privacy between public and private mode/ In private mode no new people can join, but existing players stay in the server. Default: OFF
 
-```.server status``` - reports server status, connected players, and total builds
+```/afk``` - toggles the AFK kick, whether players will be disconnected after inactivity. Default: OFF
 
-```.log``` / ```.adminlog``` - opens the admin action logs panel
+```/afk <minutes>``` - sets the time how long a player has to be inactive to be kicked. Default: 10
 
-```.whitelist <player name / ID>``` - grants GUARD admin privileges
+```/server``` - reports server status, connected players, and total builds
 
-```.unwhitelist <player name>``` - removes a player from the admin whitelist
+```/log``` / ```/adminlog``` - opens the admin action logs panel
 
-```.speedcap <number>``` - sets the maximum allowed speed in km/h
+```/whitelist <player name / ID>``` - grants GUARD admin privileges
 
-```.speedmode``` - toggles speed punishment mode between KILL and KICK. KILL destroys the build, KICK kicks the player
+```/unwhitelist <player name>``` - removes a player from the admin whitelist
 
-```.sjt <number>``` - sets the Speed Jump Threshold (SJT), which is utilized to check suspicious acceleration patterns common in speedglitched vehicles. Or to put it simply "are you speedglitching?"
+```/speedcap <number>``` - sets the maximum allowed speed in km/h. Default: 1500
 
-```.mech``` - toggles unauthorized mech detection
+```/speedmode``` - toggles speed punishment mode between KILL and KICK. KILL destroys the build, KICK kicks the player. Default: KILL
 
-```.rc``` - toggles RC missile detection
+```/sjt <number>``` - sets the Speed Jump Threshold (SJT), which is utilized to check suspicious acceleration patterns common in speedglitched vehicles. Or to put it simply "are you speedglitching?". Default: 35
 
-```.comp <number>``` - sets the build complexity limit
+```/mech``` - toggles unauthorized mech detection. Default: OFF
 
-```.maxlag <MAX|MID|LOW|ULOW> <number>``` - Configures lag and explosive block limits. Full list of affected blocks: [LagBlocks.md](LagBlocks.md)
+```/rc``` - toggles RC missile detection. Default: OFF
 
-```.maxlag enable``` - Enables the system.
+```/comp <number>``` - sets the build complexity limit. Default: 700
 
-```.maxlag disable``` - Disables the system.
+```/maxlag <MAX|MID|LOW|ULOW> <number>``` - Configures lag and explosive block limits. Full list of affected blocks: [LagBlocks.md](LagBlocks.md). Defaults: 12|30|45|60
 
-```.preset <save|load|delete|list> [name]``` - manages server configuration presets
+```/maxlag enable``` - Enables the system. Default: ON
 
-```.clean``` - cleans up structures of players not currently in build mode or occupying them. Can also clean multipart structures!
+```/maxlag disable``` - Disables the system. Default: ON
 
-```.kill <playername>``` / ```<playerID>``` - eliminates a player or destroys their vehicle
+```/preset <save|load|delete|list> [name]``` - manages server configuration presets
 
-```.freeze <playername>``` / ```<playerID>``` - freezes a player in place and destroys their vehicle
+```/clean``` - cleans up structures of players not currently in build mode or occupying them. May also clean multipart structures!
 
-```.unfreeze <playername> / <playerID>``` - unfreezes a frozen player
+```/kill <playername>``` / ```<playerID>``` - eliminates a player or destroys their vehicle
 
-```.ban <playername>``` / ```<playerID>``` - permanently bans a player
+```/freeze <playername>``` / ```<playerID>``` - freezes a player in place and destroys their vehicle
 
-```.unban <playername>``` - unbans a player from the ban list
+```/unfreeze <playername> / <playerID>``` - unfreezes a frozen player
 
-```.cleandelay <minutes>``` - sets the timer interval for automatic structure clearing (0 to disable).
+```/ban <playername>``` / ```<playerID>``` - permanently bans a player
 
-```.safeguard``` - Toggles safeguard
+```/unban <playername>``` - unbans a player from the ban list
 
-```.safeguard <number>``` - Sets the time required for a player to enter safeguard mode
+```/cleandelay <minutes>``` - sets the timer interval for automatic structure clearing (0 to disable). Default: 5
 
-```.vigilance <playername>``` / ```playerID>``` - Toggles vigilance for this player
+```/safeguard``` - Toggles safeguard
+
+```/safeguard <minutes>``` - Sets the time required for a player to enter safeguard mode. Default: 10
+
+```/vigilance <playername>``` / ```playerID>``` - Toggles vigilance for this player
 
 #### For everyone
 
-```.gui``` / ```.guard``` - opens the Home GUI
+```/gui``` / ```/guard``` - opens the Home GUI
 
-```.rules``` - opens the server rules panel
-
-```.trade <playername / playerID>``` - sends a vehicle trade request to another player. 🚨🚨⚠️☢️⚠️🙅🙅 The trading system is currently experimental and unreliable. It may cause unexpected player or vehicle positioning issues.
-
-```.trade yes``` - accepts a pending trade request
-
-```.trade no``` - declines a pending trade request
+```/rules``` - opens the server rules panel
 
 More commands are coming soon! Check [Upcoming](Upcoming.md) for a small list of features that may be added!
 
@@ -139,7 +140,7 @@ More commands are coming soon! Check [Upcoming](Upcoming.md) for a small list of
   - 8 Karats: Best resource efficiency, may lack critical features
 2. enable the mod in "session" when hosting a server
    And you're all set!
-Each version lists its included features in its Workshop description. But they're also listed below:
+Each version lists its included features in its Workshop description/ But they're also listed below:
 
 ## Version comparison
 
@@ -150,16 +151,18 @@ of the three main Gold GUARD editions!
 |---|:---:|:---:|:---:|
 | Vigilance | ✓ | ✗ | ✗ |
 | Safeguard | ✓ | ✓ | ✓ |
-| Glitch detection | ✓ | ✓ | ✗ |
+| AFK kick | ✓ | ✓ | ✓ |
+| Speedglitch detection | ✓ | ✓ | ✗ |
 | Mech detection | ✓ | ✓ | ✗ |
-| RC detection | ✓ | ✓ | ✗ |
+| Boat / submarine detection | ✓ | ✓ | ✗ |
+| RC missle detection | ✓ | ✓ | ✗ |
 | Lag protection performance (detection speed) | Very fast | Fast | Slower |
 | Player freezing (reposition speed) | Excellent | Excellent | Usable |
 | Core administration commands (kick, ban, whitelist, etc.) | ✓ | ✓ | ✓ |
 | Automatic cleanup | ✓ | ✓ | ✓ |
 | Vehicle trading | ✓ | ✓ | ✓ |
 
-Performance ratings are relative comparisons between versions.
+Performance ratings are relative comparisons between versions/
 
 For a [full feature comparison](FeatureComp.md), check out the detailed documentation!
 
