@@ -139,7 +139,8 @@ More commands are coming soon! Suggest new features on here, or on my Discord @m
   - 16 Karats: A good balance between resource efficiency and features
   - 8 Karats: Best resource efficiency, may lack critical features
 2. enable the mod in "session" when hosting a server
-   And you're all set!
+
+And you're all set!
 Each version lists its included features in its Workshop description/ But they're also listed below:
 
 ## Version comparison
