@@ -59,7 +59,7 @@ can also be accessed through chat commands.
 Commands listed below are for the 24 Karats version.
 
 Some commands and features may not be available in lighter versions.
-Check [Featurecomp/md](FeatureComp.md) for details.
+Check [Featurecomp.md](FeatureComp.md) for details.
 
 #### Admin / Whitelisted only:
 
