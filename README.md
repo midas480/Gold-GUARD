@@ -1,5 +1,5 @@
 
-# Gold-GUARD
+# Gold-GUARD - DEVELOPMENT BRANCH
 <img width="512" height="512" alt="Preview" src="https://github.com/user-attachments/assets/4e473ef4-7439-47ff-b568-6814b4e0fae5" />
 
 Heyo! I've made a ~~very complicated~~ simple server management mod for the hit game Trailmakers!
@@ -171,7 +171,7 @@ Note that no 'server mod' or 'admin mod' is fully bulletproof. It can always be 
 ## Note to people that want to contribute
 Most of this mod is finished, but there's just one thing pissing me off: The trading system. It's very unreliable, sometimes it teleports you into the ground, or way too high up, or it clips your vehicle into the ground. This is something I could really use your help with.
 
-for a full list of things i want to get done go to [Upcoming.md](Upcoming.md)
+for a full list of things i want to get done go to [the Devlist](Devlist.md)
 
 -----
 ## Special thanks
