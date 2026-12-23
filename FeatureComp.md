@@ -97,7 +97,7 @@ Feel free to ignore this warning if you have a beefy PC.
 | Server rules | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Vehicle trading | ⚪ | ⚪ | ⚪ | ❔ | ⚪ |
 
-## Which version should I choose❔
+## Which version should I choose?
 
 - **24 Karats:** Recommended for servers that want the
   full Gold GUARD experience.
