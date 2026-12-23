@@ -1,6 +1,7 @@
 
 # Gold-GUARD - DEVELOPMENT BRANCH
-<img width="512" height="512" alt="Preview" src="https://github.com/user-attachments/assets/4e473ef4-7439-47ff-b568-6814b4e0fae5" />
+<img width="512" height="512" alt="preview" src="https://github.com/user-attachments/assets/3d15e71b-1cc9-46c6-8132-6676cb9db718" />
+
 
 Heyo! I've made a ~~very complicated~~ simple server management mod for the hit game Trailmakers!
 No no, don't worry, it's very simple to use, as it requires (almost) zero human attention to function. The mod does all of the boring stuff for you, so you can focus on actually playing the game.
