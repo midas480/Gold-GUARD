@@ -8,6 +8,8 @@ what follows are my wants, in order of how much i want it fixed/upgraded/impleme
 
 4. Adding Jetdetect - like mechdetection but for jets and the like
 
-5. Fix the rules tab so its more customizable
+5. Improve mechdetection & RC missle detection
 
-6. DLL detection/protection, id imagine this as very hard to implement, but maybe some weird `function ModBlock.DoDamageAmount + function ModBlock.IsDamaged` to the build a player is sitting in could work for detecting plugins that make you invincible? idk much about dll modding so this ones for you guys
+6. Fix the rules tab so its more customizable
+
+7. DLL detection/protection, id imagine this as very hard to implement, but maybe some weird `function ModBlock.DoDamageAmount + function ModBlock.IsDamaged` to the build a player is sitting in could work for detecting plugins that make you invincible? idk much about dll modding so this ones for you guys
